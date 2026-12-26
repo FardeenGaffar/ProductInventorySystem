@@ -37,19 +37,8 @@ The video demonstrates the application's features, CRUD operations, database int
 | `App.config` | SQL Server connection string |
 | `ProductInfoDB_Schema.sql` | Database, table, and sample-data setup script |
 
-## Requirements
-- Windows
-- Visual Studio 2022 with the **.NET desktop development** workload
-- .NET Framework 4.8 Developer Pack / targeting pack
-- SQL Server LocalDB or another configured SQL Server instance
 
-## Setup and run
-1. Clone or download this repository.
-2. Open `InventorySystem.slnx` in Visual Studio 2022. If your Visual Studio installation does not support `.slnx`, open `InventorySystem.csproj` instead.
-3. In SQL Server Management Studio, connect to your SQL Server instance.
-4. Open and execute `ProductInfoDB_Schema.sql`. This creates `ProductInfoDB`, the `dbo.Products` table, and six sample records.
-5. Open `App.config` and verify the `Data Source` in the `ProductInfoDB` connection string. The default is `(localdb)\MSSQLLocalDB`. Change it if you use another SQL Server instance.
-6. Build the solution and press **F5** to run the application.
+
 
 ### Default connection string
 ```xml
@@ -57,10 +46,6 @@ The video demonstrates the application's features, CRUD operations, database int
      connectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=ProductInfoDB;Integrated Security=True"
      providerName="System.Data.SqlClient" />
 ```
-Do not commit personal credentials or production connection strings to a public repository.
-
-### Database script note
-The schema script creates the database and table if they do not exist. It also refreshes the six sample IDs (`B101`, `B102`, `B107`, `B201`, `B202`, and `B203`) each time it is run. Back up data you want to keep before rerunning the script.
 
 
 ## Learning outcomes
