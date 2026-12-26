@@ -1,0 +1,24 @@
+# Visual Studio user and workspace files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Generated/cache files
+*.cache
+*.pdb
+*.ilk
+*.obj
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
