@@ -2,6 +2,12 @@
 
 A C# Windows Forms desktop application for managing product inventory using SQL Server and a `DataGridView`. This project demonstrates CRUD operations and object-oriented programming concepts.
 
+## Demonstration Video
+
+[Watch the Project Demonstration](https://drive.google.com/file/d/1w2Te109ftCk8Hobjy37yWfyLBNo7WIAE/view?usp=drive_link)
+
+The video demonstrates the application's features, CRUD operations, database integration, and overall functionality.
+
 ## Features
 - **Create:** Add general and perishable products.
 - **Read:** Load product records from SQL Server and display them in a `DataGridView`.
